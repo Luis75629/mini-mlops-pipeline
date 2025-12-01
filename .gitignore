@@ -1,0 +1,36 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+crash.log
+crash.*.log
+
+# Variables locales sensibles.
+*.tfvars
+*.tfvars.json
+
+#Python / FastAPI
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+env/
+
+# Archivos de entorno / secretos
+.env
+.env.*
+
+
+#Herramientas
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
